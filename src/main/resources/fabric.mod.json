@@ -1,7 +1,7 @@
 {
 	"schemaVersion": 1,
 	"id": "minecartboost",
-	"version": "1.1.0",
+	"version": "1.1",
 	"name": "Minecart W-Boost",
 	"description": "Holding W in a minecart on rails accelerates it much harder. Configured in config/minecartboost.json.",
 	"environment": "server",
